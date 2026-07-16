@@ -1,0 +1,169 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.main {
+    height: 1000px;
+    width: 100%; 
+    background-color: crimson;
+    display: flex;
+    justify-content: center;
+}
+
+.main1 {
+
+    height: 500px;
+    width: 85%;
+    background-color: rgb(151, 100, 100);
+    display: flex;
+    margin: 80px;
+    
+
+}
+
+.parent1 {
+    height: 500px;
+    width: 40%;
+    background-color: rgb(238, 91, 91);
+}
+
+.parent2 {
+    height: 500px;
+    width: 60%;
+    background-color: white;
+    
+    
+}
+.child1{
+    background-color: rgb(238, 91, 91);
+    height: 200px;
+    display: flex;
+}
+.b1{
+    background-color: rgb(238, 91, 91);
+    width: 25%;
+}
+.b2{
+    background-color: rgb(253, 252, 252);
+    width: 5px;
+    height: 65px;
+    margin-top: 45px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.b3{
+    background-color: rgb(238, 91, 91);
+    width: 25%;
+}
+.b4{
+    background-color: rgb(238, 91, 91);
+    width: 25%;
+}
+
+.child2{
+    background-color: rgb(48, 8, 8);
+    height: 300px;
+    display: flex;
+}
+.s1{
+    background-color: rgb(238, 91, 91);
+    width: 50%;
+    height: 300px;
+}
+.s2{
+    background-color: rgb(238, 91, 91);
+    height: 300px;
+    width: 50%;
+}
+.m1{
+    background-color: rgb(246, 243, 243);
+    height: 6px;
+    width: 70px;
+    margin-top: 144px;
+    
+
+}
+.m2{
+    background-color: rgb(238, 91, 91);
+    height: 150px;
+    
+}
+
+.family1{
+    background-color: aqua;
+    height: 70%;
+    display: flex;
+}
+.family2{
+    background-color: blue;
+    height: 30%;
+    display: flex;
+}
+.son1{
+    background-color: white;
+    width: 75%;
+}
+.son2{
+    background-color: white;
+    width: 25%;
+    height: 500px;
+}
+.d1{
+    background-color: white;
+    width: 25%;
+}
+.d2{
+    background-color: white;
+    width: 25%;
+}
+.d3{
+    background-color: white;
+    width: 25%;
+}
+.g1{
+    background-color: rgb(238, 91, 91);
+    width: 70px;
+    height: 50%;
+    margin-top: 0px;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+.g2{
+    background-color: white;
+    width: 80px;
+    height: 50%;
+    margin-top: 6px;
+    margin-left: 35px;
+    margin-right: 50px;
+    font-size: 16px;
+    
+}
+.g3{
+    background-color: rgb(238, 91, 91);
+    width: 60px;
+    height: 5px;
+    margin-top: 45px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.box1{
+    height: 50px;
+    width: 50px;
+    background-color: crimson;
+    position: absolute;
+    top: 50px;
+    left: 605px;
+    transform: rotate(43deg);
+}
+.box2{
+    height: 50px;
+    width: 50px;
+    background-color: crimson;
+    position: absolute;
+    top: 564px;
+    left: 608px;
+    transform: rotate(43deg);
+}  
+
